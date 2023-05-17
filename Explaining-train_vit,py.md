@@ -1,4 +1,4 @@
-This page explains the train_vit.py script. 
+This page explains the `train_vit.py` script. 
 
 1. **PyTorch and its Modules**: 
    - `torch`: The main PyTorch library. This contains all the tensor operations and functions you need.
