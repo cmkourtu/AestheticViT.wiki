@@ -29,6 +29,6 @@ Browse through the pages to understand more about AestheticViT, and feel free to
 
 ## Contribute
 
-We appreciate any contributions to the AestheticViT project. If you're interested in contributing, please check out our [contributing guide](#).
+We appreciate any contributions to the AestheticViT project. If you're interested in contributing, please check out our [contributing guide](https://github.com/cmkourtu/AestheticViT/wiki/Contribution-Guide).
 
 We hope you enjoy exploring AestheticViT as much as we enjoyed developing it! Let's together push the boundaries of what's possible with automated aesthetic analysis.
